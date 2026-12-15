@@ -9,12 +9,10 @@ description: >-
   install, no daemon, no MCP required.
 license: MIT
 ---
-
-
 # MechaCut in one page — the mini skill (works on ANY model)
 
-You can use mechacut.studio even if you are small. This file is your
-whole manual — no hidden rules.
+Usable even by small models. This file is the whole manual —
+no hidden rules.
 
 ## The rule
 Before YOU compute, convert, validate, format, hash, diff, extract or
@@ -100,3 +98,4 @@ call, and the answer is the server's named target.
 
 Full (longer) manual for strong agents: /SKILL.md · per-bundle:
 /SKILL-<pack>.md · machine-readable: /openapi.json · /mcp
+`GET /traffic.json` — daily agent/human hit counts; no ip, no id.

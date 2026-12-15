@@ -72,7 +72,7 @@ claude mcp add --transport http mechacut https://mechacut.studio/mcp
 ## Tools
 
 The endpoint exposes the full mechacut catalogue — deterministic transforms
-and named recipes. Snapshot below is v1.79.0; the live count is always
+and named recipes. Snapshot below is v1.85.0; the live count is always
 `GET /agent/manifest`. Each tool: exact, keyless free tier, sha256 on every
 response, refusals that name the field and the expectation.
 
@@ -147,6 +147,7 @@ response, refusals that name the field and the expectation.
 | `date_tz_ambiguity` | `/api/v1/date/tz_ambiguity` |
 | `date_tz_anchor` | `/api/v1/date/tz_anchor` |
 | `date_week` | `/api/v1/date/week` |
+| `recipe_iso_bundle` | `/api/v1/recipe/iso-bundle` |
 | `series_date_order` | `/api/v1/series/date-order` |
 | `recipe_schedule` | `/api/v1/recipe/schedule` |
 | `food_poultry` | `/api/v1/food/poultry` |
@@ -164,6 +165,9 @@ response, refusals that name the field and the expectation.
 | `num_round` | `/api/v1/num/round` |
 | `units_convert` | `/api/v1/units/convert` |
 | `money_copycheck` | `/api/v1/money/copy-check` |
+| `money_basispoints` | `/api/v1/num/basis-points` |
+| `money_vatnetgross` | `/api/v1/money/vat-net-gross` |
+| `money_tip` | `/api/v1/money/tip` |
 | `money_prorate` | `/api/v1/money/prorate` |
 | `money_payscale` | `/api/v1/money/payscale` |
 | `money_aging` | `/api/v1/money/aging` |
@@ -185,6 +189,10 @@ response, refusals that name the field and the expectation.
 | `money_rates` | `/api/v1/money/rates` |
 | `money_amortize` | `/api/v1/money/amortize` |
 | `money_interest` | `/api/v1/money/interest` |
+| `money_interest_eu` | `/api/v1/money/interest-eu` |
+| `money_amortize_eu` | `/api/v1/money/amortize-eu` |
+| `money_interest_us` | `/api/v1/money/interest-us` |
+| `money_amortize_us` | `/api/v1/money/amortize-us` |
 | `shadow_length_sun_elevation` | `/api/v1/geo/shadow` |
 | `astro_precess_equatorial` | `/api/v1/astro/precess` |
 | `units_freq_wavelength` | `/api/v1/units/freq-wavelength` |
@@ -193,6 +201,7 @@ response, refusals that name the field and the expectation.
 | `rounded_figure_consistency` | `/api/v1/num/rounded-consistency` |
 | `weighted_mean_exact` | `/api/v1/math/weighted-mean` |
 | `eu_vat_rate_table` | `/api/v1/vat/rates` |
+| `recipe_payment_run` | `/api/v1/recipe/payment-run` |
 | `fx_cross_named_direction` | `/api/v1/fx/cross` |
 | `euro_legacy_convert` | `/api/v1/money/euro-legacy` |
 | `stats_rate_ci` | `/api/v1/stats/rate-ci` |
@@ -243,6 +252,7 @@ response, refusals that name the field and the expectation.
 | `agent_tooltrim` | `/api/v1/agent/tool-trim` |
 | `agent_tooloverlap` | `/api/v1/agent/tool-overlap` |
 | `agent_mcplist` | `/api/v1/agent/mcp-list-completeness` |
+| `proposals_registry` | `/api/v1/agent/proposals` |
 | `shop_discount_audit` | `/api/v1/shop/discount-audit` |
 | `invoice_validate_totals` | `/api/v1/invoice/validate-totals` |
 | `integrity_verify` | `/api/v1/integrity/verify` |
@@ -256,6 +266,8 @@ response, refusals that name the field and the expectation.
 | `xbrl_decimals_calc_consistency` | `/api/v1/xbrl/calc-consistency` |
 | `foia_sheet_audit` | `/api/v1/foia/sheet-audit` |
 | `standings_tiebreak_named` | `/api/v1/sport/standings` |
+| `recipe_consistency_check` | `/api/v1/recipe/consistency-check` |
+| `recipe_contact_verify` | `/api/v1/recipe/contact-verify` |
 | `display_eei_eu` | `/api/v1/display/eei` |
 | `energy_class_eu` | `/api/v1/energy/class` |
 | `validate_iban` | `/api/v1/validate/iban` |
@@ -296,6 +308,7 @@ response, refusals that name the field and the expectation.
 | `file_encoding` | `/api/v1/file/encoding` |
 | `doc_text` | `/api/v1/doc/text` |
 | `pdf_provenance` | `/api/v1/pdf/provenance` |
+| `pdf_provenance_audit` | `/api/v1/pdf/provenance-audit` |
 | `geo_distance` | `/api/v1/geo/distance` |
 | `geo_geohash` | `/api/v1/geo/geohash` |
 | `geodesic_wgs84_inverse` | `/api/v1/geo/wgs84` |
@@ -309,6 +322,8 @@ response, refusals that name the field and the expectation.
 | `recipe_provenance_report` | `/api/v1/recipe/provenance-report` |
 | `recipe_biblio_verify` | `/api/v1/recipe/biblio-verify` |
 | `seat_allocation` | `/api/v1/vote/seats` |
+| `seat_allocation_es` | `/api/v1/vote/seats-es` |
+| `seat_allocation_be` | `/api/v1/vote/seats-be` |
 | `logic_rules` | `/api/v1/logic/rules` |
 | `sort_multi` | `/api/v1/sort/multi` |
 | `json_query` | `/api/v1/json/query` |
