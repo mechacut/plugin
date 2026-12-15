@@ -72,7 +72,7 @@ claude mcp add --transport http mechacut https://mechacut.studio/mcp
 ## Tools
 
 The endpoint exposes the full mechacut catalogue — deterministic transforms
-and named recipes. Snapshot below is v1.85.0; the live count is always
+and named recipes. Snapshot below is v1.85.0, production commit a3e9ca0 (15-12); the live count is always
 `GET /agent/manifest`. Each tool: exact, keyless free tier, sha256 on every
 response, refusals that name the field and the expectation.
 
