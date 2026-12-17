@@ -8,7 +8,7 @@ description: >-
   done twice is a tool, consult before acting, verified tools evolve with
   their owner. Contract-as-unit: the protocol is the tool's birth
   certificate, not the transport.
-license: MIT
+license: Apache-2.0
 ---
 
 
